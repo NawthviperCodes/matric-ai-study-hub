@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+
+{% block title %}Home - FundaSmart{% endblock %}
+
+{% block content %}
+    <h1>Welcome</h1>
+    <p>
+        FundaSmart is your AI-powered study partner, built to help South African Grade 12 learners to master their subjects and ace their exams.
+    </p>
+    <p>
+        Choose a subject below to get started, or ask our general AI tutor for help.
+    </p>
+
+    <h2>Study Hub</h2>
+    <div class="subject-grid">
+        <a href="#english-section" class="subject-card">
+            <span class="emoji">📖</span>
+            <h3>English FAL</h3>
+            <p>Practice literature, check essays, and improve your vocabulary.</p>
+        </a>
+
+        <a href="/maths" class="subject-card"> <span class="emoji">🧮</span>
+            <h3>Pure Mathematics</h3>
+            <p>Get step-by-step help with algebra, calculus, and trigonometry.</p>
+        </a>
+
+        <a href="#maths-lit" class="subject-card">
+            <span class="emoji">📊</span>
+            <h3>Maths Literacy</h3>
+            <p>Master financial maths, data handling, and measurement.</p>
+        </a>
+    </div>
+
+    <h2 id="english-section" style="margin-top: 40px;">English FAL Literature</h2>
+    <p>Select a text you are studying:</p>
+    <ul>
+        <li><a href="/story/nothing-but-the-truth">Study: Nothing But the Truth</a></li>
+        <li><a href="/story/romeo-and-juliet">Study: Romeo and Juliet</a></li>
+    </ul>
+{% endblock %}

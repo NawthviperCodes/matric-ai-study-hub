@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block title %}Pure Maths Tutor{% endblock %}
+
+{% block content %}
+    <h2>🧮 Pure Maths AI Tutor</h2>
+    <p>Stuck on a problem? Ask for step-by-step help with algebra, functions, calculus, trigonometry, and more.</p>
+    
+    <form method="POST">
+        <input type="text" name="user_input" placeholder="e.g., 'How do I find the derivative of 3x^2?'" required>
+        <br><br>
+        <button type="submit">Solve</button>
+    </form>
+
+    {% if answer %}
+        <h3 style="margin-top: 30px;">AI Solution:</h3>
+        <pre style="white-space: pre-wrap; background-color: #f9f9f9; padding: 15px; border-radius: 6px;">{{ answer }}</pre>
+    {% endif %}
+{% endblock %}

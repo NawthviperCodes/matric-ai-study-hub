@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ story_name.replace('-', ' ').title() }}{% endblock %}
+
+{% block content %}
+    <h1>{{ story_name.replace('-', ' ').title() }}</h1>
+
+    <h3>Key Summary</h3>
+    <p>{{ summary }}</p>
+
+    <h3>Key Vocabulary</h3>
+    <ul>
+        {% for word, definition in vocab.items() %}
+            <li><strong>{{ word.title() }}:</strong> {{ definition }}</li>
+        {% endfor %}
+    </ul>
+
+    <h3>Study Questions</h3>
+    <ul>
+        {% for q in questions %}
+            <li>{{ q }}</li>
+        {% endfor %}
+    </ul>
+    
+    <hr style="margin-top: 30px;">
+    <a href="/tutor">→ Ask the AI Tutor about this story</a>
+{% endblock %}

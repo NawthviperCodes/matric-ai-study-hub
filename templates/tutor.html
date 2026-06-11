@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block title %}AI Tutor{% endblock %}
+
+{% block content %}
+    <h2>🤖 Ask the AI Tutor</h2>
+    <p>Ask anything about English, Maths, Life Orientation, or any other subject.</p>
+    
+    <form method="POST">
+        <input type="text" name="user_input" placeholder="e.g., 'Explain the theme of betrayal in Nothing But the Truth'" required>
+        <br><br>
+        <button type="submit">Ask</button>
+    </form>
+
+    {% if answer %}
+        <h3 style="margin-top: 30px;">AI Answer:</h3>
+        <pre style="white-space: pre-wrap; background-color: #f9f9f9; padding: 15px; border-radius: 6px;">{{ answer }}</pre>
+    {% endif %}
+{% endblock %}

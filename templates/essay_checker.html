@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block title %}Essay Checker{% endblock %}
+
+{% block content %}
+    <h2>📝 Essay Checker</h2>
+    <p>Paste your English FAL essay below to get instant feedback on structure, grammar, and vocabulary.</p>
+
+    <form method="POST">
+        <textarea name="essay" placeholder="Paste your essay here..." required></textarea><br><br>
+        <button type="submit">Check My Essay</button>
+    </form>
+
+    {% if feedback %}
+        <h3 style="margin-top: 30px;">✅ Feedback:</h3>
+        <pre style="white-space: pre-wrap; background-color: #f9f9f9; padding: 15px; border-radius: 6px;">{{ feedback }}</pre>
+    {% endif %}
+{% endblock %}
